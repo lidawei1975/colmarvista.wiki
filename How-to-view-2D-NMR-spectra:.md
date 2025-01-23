@@ -1,4 +1,4 @@
-```html
+<HTML>
 <h2>NMR Spectrum Viewer and Processor</h2>
 
 <p>This web-based tool allows you to view and process 2D NMR spectra. It is part of the frontend for the more advanced <a href="https://spin.ccic.osu.edu">COLMAR deep picker</a> server.</p>
@@ -43,15 +43,3 @@
   <li>View horizontal and vertical cross sections of the last spectrum in the list.</li>
 </ol>
 ```
-
-Key changes and explanations:
-
-*   **Headings:** Used `<h2>` for the main title and `<h3>` for section titles.
-*   **Paragraphs:** Wrapped introductory text in `<p>` tags.
-*   **Ordered Lists:** Used `<ol>` (ordered list) for numbered steps. The `start="2"` and `start="3"` attributes ensure the numbering continues correctly across sections.
-*   **Unordered Lists:** Used `<ul>` (unordered list) for bullet points within steps.
-*   **Code Formatting:** Used `<code>` tags to format the `totxt` command.
-*   **Links:** The link to COLMAR is now correctly formatted with an `<a>` tag.
-*   **Indentation:** Added indentation to improve readability of the HTML structure.
-
-This HTML will render the instructions in a well-structured and readable format in a web browser.
