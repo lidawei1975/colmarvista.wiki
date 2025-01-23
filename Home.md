@@ -2,3 +2,4 @@ Welcome to the colmarviewer wiki!
 
 Instructions for the user.
 1. [How to upload and view 2D NMR spectra.](How-to-view-2D-NMR-spectra)
+2. [How to run peak picking (or loading) and peak fitting.](Running-Deep-Picker-and-Peak-Fitting)
