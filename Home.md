@@ -5,4 +5,4 @@ Instructions for the user.
 2. [How to run peak picking (or loading) and peak fitting.](Running-Deep-Picker-and-Peak-Fitting)
 3. [How to process Bruker time domain data.](Processing-Bruker-Data)
 4. [How to run manual phase correction.](Manual-phase-correction)
-5. [A pseudo-3D workflow.](Pseudo-3D Data Processing)
+5. [A pseudo-3D workflow.](Pseudo-3D-Data-Processing)
