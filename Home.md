@@ -7,7 +7,7 @@ Welcome to the COLMARvista wiki page.
 4. [How to run manual phase correction.](Manual-phase-correction)
 5. [Pseudo-3D workflow.](Pseudo‐3D-Data-Processing)
 
-Known Limitations## 
+## Known Limitations
 
 1. COLMARvista has an inherent total file size limit of 4GB. It may fail if your spectral file is too large or if your pseudo-3D experiments contain too many planes.
 2. Pseudo-3D time-domain data processing does not function if the experiment is incomplete (i.e., the actual number of traces along the indirect dimension is less than the planned number).
