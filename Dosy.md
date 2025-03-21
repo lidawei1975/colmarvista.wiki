@@ -7,4 +7,6 @@
 
 <li> The fitted diffusion constants can then be used to color-code the peaks in the main plot, visually representing diffusion differences. Additionally, these diffusion constant values can be added as labels to each peak, providing direct quantitative information about molecular size and behavior.<li>
 
+</ul>
+
 </html>
