@@ -24,4 +24,7 @@
   <li>
     <p><b>Downloading and Controlling Peak Visibility:</b> You can download the picked and fitted peak list and control the visibility of the peaks using the provided buttons and checkboxes.</p>
   </li>
+  <li>
+<p>Peak visualization is customizable, allowing users to adjust symbol size and line width. Peaks can be color-coded using various peak parameters (e.g., height) or a uniform color. Furthermore, labels displaying selected peak properties, such as assignments, can be added to all visible peaks.</p>
+ </li>
 </ol>
