@@ -41,7 +41,7 @@
   <li><b>Viewing Cross Sections:</b> To view horizontal and vertical cross sections of a spectrum, select its "Cross Section" or "Projection" checkbox. When viewing cross sections, hover your mouse cursor over the desired location on the 2D plot for at least 3 seconds to activate the cross-section plot. Only one spectrum can be selected.</li>
 </ul>
 
-    <h3>How to Use the Magnifying Glass Tool (on contour plot only) </h2>
+    <h3>How to Use the Magnifying Glass Tool (on contour plot only) </h3>
     <ul>
         <li><strong>Enable/Disable</strong>: Toggle the tool on or off (left-top of plot)</li>
         <li><strong>Adjust Magnification</strong>: Set ratio (e.g., 4, 10).</li>
