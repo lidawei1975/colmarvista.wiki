@@ -8,8 +8,6 @@ Welcome to the COLMARvista wiki page.
 5. [How to run manual phase correction.](Manual-phase-correction)
 6. [Pseudo-3D workflow.](Pseudo‐3D-Data-Processing)
 7. [2D DOSY analysis.](Dosy)
-8. [Synchronized view across windows/tabs](Sync)
-9. [Magnifying glass tool](Magnifying)
 
 ## Known Limitations
 
