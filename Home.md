@@ -7,7 +7,6 @@ Welcome to the COLMARvista wiki page.
 4. [How to process Bruker time domain data.](Processing-Bruker-Data)
 5. [How to run manual phase correction.](Manual-phase-correction)
 6. [Pseudo-3D workflow.](Pseudo‐3D-Data-Processing)
-7. [2D DOSY analysis.](Dosy)
 
 ## Known Limitations
 
