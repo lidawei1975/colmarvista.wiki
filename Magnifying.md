@@ -2,7 +2,7 @@
 <html lang="en">
 
 <body>
-    <h2>How to Use the Magnifying Glass Tool</h2>
+    <h2>How to Use the Magnifying Glass Tool (on contour plot only) </h2>
     <ol>
         <li><strong>Enable/Disable</strong>: Toggle the tool on or off (left-top of plot)</li>
         <li><strong>Adjust Magnification</strong>: Set ratio (e.g., 4, 10).</li>
