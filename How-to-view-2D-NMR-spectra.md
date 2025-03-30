@@ -38,7 +38,7 @@
   <li><b>Zooming:</b> Brush an area in the main plot to zoom in. Use the provided buttons to zoom out, return to the full view, or reset all zoom levels.</li>
   <li><b>Zooming (1D Plots):</b> On the two 1D plots, drag to pan and use the mouse wheel to zoom. The viewing regions of the 2D plot and the 1D plots are synchronized.</li>
   <li><b>Reordering Spectra:</b> When multiple spectra are loaded, drag and drop them to reorder their display on the plot. Spectra listed later will be drawn on top of earlier spectra.</li>
-  <li><b>Viewing Cross Sections:</b> To view horizontal and vertical cross sections of a spectrum, select its "Cross Section" or "Projection" checkbox. When viewing cross sections, hover your mouse cursor over the desired location on the 2D plot for at least 3 seconds to activate the cross-section plot. Only one spectrum can be selected.</li>
+  <li><b>Viewing Cross Sections:</b> To view horizontal and vertical cross sections of a spectrum, select its "Cross Section" or "Projection" checkbox. When viewing cross sections, hover your mouse cursor over the desired location on the 2D plot for at least 3 seconds (with "Pause the cursor" checked) to activate the cross-section plot or right click on the plot (with "Right click" checked). Only one spectrum can be selected.</li>
 </ul>
 
 <h3>How to Use the Magnifying Glass Tool (on contour plot only) </h3>
