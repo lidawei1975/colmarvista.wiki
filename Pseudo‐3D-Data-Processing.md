@@ -24,5 +24,7 @@
 
 <li> The fitted diffusion constants can then be used to color-code the peaks in the main plot, visually representing diffusion differences. Additionally, these diffusion constant values can be added as labels to each peak, providing direct quantitative information about molecular size and behavior.</li>
 
+<li> If you want to check the fitting quality, hover your mouse over pseudo-3D peaks to display DOSY fitting details as a 2D plot.</li>
+
 </ol>
 
