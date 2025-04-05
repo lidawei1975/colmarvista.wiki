@@ -3,7 +3,7 @@
  <li><b>Files upload.</li>
 <ul>
   <li>
-    <p><b>Supported experiment:</b> Currently, the tool supports 2D and pseudo-3D data. For Non-Uniform Sampling (NUS) experiments, only 2D data is supported. It also requires Bruker Topspin version >=3.0 and it only supports Echo-antiecho or State-TPPI mode along indirect dimension.</p>
+    <p><b>Supported experiment:</b> Currently, the tool supports 2D and pseudo-3D data. For Non-Uniform Sampling (NUS) experiments, only 2D data is supported. It also requires Bruker Topspin version **>=3.0** and it only supports **Echo-antiecho or State-TPPI** mode along indirect dimension.</p>
   </li>
   <li>
     <p><b>Direct Dimension Files:</b> Upload the FID file (typically named `fid` or `ser`) and the acquisition file (typically named `acqus`) for the direct dimension.</p>
