@@ -64,5 +64,6 @@
 <ul>
   <li>The user can click the download button to save the current 2D contour plot as a PNG file. The downloaded image will match the on-screen dimensions in pixels.</li>
   <li>COLMARvista also offers an option to increase the resolution of the downloaded file, up to 10 times the original size.</li>
+  <li>The user can also customize the plot label font size to achieve optimal visualization.</li>
 </ul>
 
