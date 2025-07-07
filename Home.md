@@ -8,7 +8,7 @@ Welcome to the COLMARvista wiki page.
 5. [How to run manual phase correction.](Manual-phase-correction)
 6. [Pseudo-3D workflow.](Pseudo‐3D-Data-Processing)
 
-## Instructions for COLMARvista 1D
+## Instructions for COLMARvista 1D (colmarvista/index_1d.html)
 1. [Save and load of current workspace.](Save-and-load-1D)
 2. [How to upload and view 1D NMR spectra.](How-to-view-NMR-spectra-1D)
 3. [How to run peak picking and peak fitting.](Running-Deep-Picker-and-Peak-Fitting-1D)
