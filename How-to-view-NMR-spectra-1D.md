@@ -25,6 +25,6 @@
 
 <h3> Download plot for publication</h3>
 <ul>
-  <li>The user can click the download button to save the current 2D contour plot as a PNG file. The downloaded image will match the on-screen dimensions in pixels.</li>
+  <li>The user can click the download button to save the current plot in SVG format, which is a vector format with unlimited resolution.</li>
 </ul>
 
