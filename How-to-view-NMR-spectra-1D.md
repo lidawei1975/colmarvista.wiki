@@ -20,7 +20,7 @@
   <li><b>Pan:</b> Click and hold left mouse button then drag to pan the plot. </li>
   <li><b>Rescale and reference correction</b>. Hold Alt key, then use wheel to rescale current spectrum or use pan to correct reference of current spectrum.</li>
   <li><b>Reordering Spectra:</b> When multiple spectra are loaded, drag and drop them to reorder their display on the plot. Spectra listed later will be drawn on top of earlier spectra.</li>
-
+</ul>
 
 
 <h3> Download plot for publication</h3>
