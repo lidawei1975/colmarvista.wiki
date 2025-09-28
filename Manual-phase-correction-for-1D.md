@@ -1,4 +1,5 @@
 <p><b>Manual Phase Correction:</b> Use the following steps to manually adjust phase correction after processing a 1D spectrum:</p>
+<p>Please run this manual correction before any reference correction.</p>
 <ol>
   <li>Select a spectrum from the spectra list. The spectrum must contain imaginary data.</li>
   <li>Hold <b>Shift</b> (for coarse adjustment) or <b>Control</b> (for fine adjustment), then use the mouse wheel to adjust the P0 phase.</li>
