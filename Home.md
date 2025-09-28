@@ -13,7 +13,7 @@ Welcome to the COLMARvista wiki page.
 2. [How to upload and view 1D NMR spectra.](How-to-view-NMR-spectra-1D)
 3. [How to run peak picking and peak fitting.](Running-Deep-Picker-and-Peak-Fitting-1D)
 4. [How to process Bruker time domain data.](Processing-Bruker-Data-1D)
-5. [How to run manual phase correction.](Manual-phase-correction-1D)
+5. [How to run manual phase correction.](Manual-phase-correction-for-1D)
 
 ## Known Limitations
 1. COLMARvista has an inherent total file size limit of 4GB. It may fail if your spectral file is too large or if your pseudo-3D experiments contain too many planes.
