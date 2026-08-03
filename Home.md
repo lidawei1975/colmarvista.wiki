@@ -1,4 +1,5 @@
-Welcome to the COLMARvista wiki page.
+# IMPORTANT: outdated. Please use document page of the server for latest update.
+Welcome to the COLMARvista wiki page. 
 
 ## Instructions for 2D
 1. [Save and load of current workspace.](Save-and-load)
